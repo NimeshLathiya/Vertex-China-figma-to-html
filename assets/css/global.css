@@ -1,0 +1,52 @@
+@import "base.css";
+@import "components.css";
+@import "layout.css";
+@import "utilities.css";
+@import url("https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@layer base, components, layout, utilities;
+
+@theme {
+
+  --font-heading-1: "Canela Text Trial", serif;
+  --font-heading-2: "Gordita", serif;
+  --font-btn: "Inter", sans-serif;
+
+  --text-white: #ffffff;
+  --text-black: #000000;
+
+  --spacing: 1px;
+
+  --text-main-green: #6ea187;
+  --text-dark-green: #0e6237;
+  --text-new-black: #001202;
+  --text-gray: #585c5a;
+
+  --bg-white: #ffffff;
+  --bg-main-green: #0e6237;
+  --bg-dark-green: #002802;
+  --bg-gray: #e4e4e4;
+  --bg-darakgray: #313233;
+  --bg-new-black: #001202;
+  --bg-gray-2: #bbbbbb;
+  --linear-green: ;
+
+  --text-heading-h1: 64px;
+  --text-heading-h2: 48px;
+  --text-heading-h3: 32px;
+  --text-heading-h4: 24px;
+  --text-heading-h5: 16px;
+  --text-heading-h6: px;
+
+  --custom: 16px;
+
+  --breakpoint: 1500px;
+  --breakpoint: 1400px;
+  --breakpoint: 1200px;
+  --breakpoint: 1024px;
+  --breakpoint: 992px;
+  --breakpoint: 768px;
+  --breakpoint: 575px;
+  
+}

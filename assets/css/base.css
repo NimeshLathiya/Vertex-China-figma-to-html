@@ -1,0 +1,14 @@
+@layer base {
+  section {
+    @apply relative;
+  }
+
+  .container {
+    @apply w-full px-55 mx-auto;
+  }
+
+  .container-fluid {
+    @apply w-full px-100 mx-auto;
+  }
+
+}
